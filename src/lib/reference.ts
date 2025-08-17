@@ -48,7 +48,7 @@ class SampleSettingTab extends PluginSettingTab {
 }
 
 export class MyPlugin extends Plugin {
-	settings: MyPluginSettings;
+	// settings: MyPluginSettings;
 
 	async onload() {
 		await this.loadSettings();
