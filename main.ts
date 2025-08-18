@@ -1,3 +1,3 @@
-import { MyPlugin } from "src/lib/reference";
+import { MyConnectionsPlugin } from "src/lib/myConnections";
 
-export default MyPlugin;
+export default MyConnectionsPlugin;
